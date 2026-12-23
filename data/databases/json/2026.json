@@ -2883,6 +2883,99 @@
       "topic": [
         "ecohydrology"
       ]
+    },
+    {
+      "title": "Synchronous dampening of dryland vegetation greening under soil drought-dominated climate extremes",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Jiwang",
+          "last_name": "Tang"
+        },
+        {
+          "first_name": "Ben",
+          "last_name": "Niu"
+        },
+        {
+          "first_name": "Jinlong",
+          "last_name": "Peng"
+        },
+        {
+          "first_name": "Zhigang",
+          "last_name": "Hu"
+        },
+        {
+          "first_name": "Xianzhou",
+          "last_name": "Zhang"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Climate extremes (CEs), which generally drive negative extreme anomalies in vegetation growth (NEGs), have been widely documented against the backdrop of global vegetation greening. However, the long-term impacts of CEs on vegetation growth trends remain poorly understood. Here, using satellite-derived vegetation indices (kNDVI, LAI, and LCSIF) and climate datasets, we examined the temporal dynamics of CE-related NEGs and their influence on vegetation greening across global drylands from 1982 to 2020. Our results revealed a significant upward trend in NEGs over the past four decades, which offset 33.6% of the greening magnitude in drylands. Among various CEs, soil droughts emerged as the dominant driver of the rising NEGs, attributable to both an increased frequency of soil drought events and heightened vegetation susceptibility to such stress. Furthermore, Earth System Models substantially underestimated the escalating magnitude of NEGs and their dampening effects on vegetation greening. These findings indicate that CE-induced NEGs are slowing dryland greening and underscore an intensifying destabilization risk for vegetation growth across global drylands.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S016819232600571X",
+      "date_added": "2026-12-23",
+      "id": "ee330bcbef224648e88ecd4bed5b74ce",
+      "topic": [
+        "statistics-big-data"
+      ]
+    },
+    {
+      "title": "Carbon and water flux responses and delayed recovery to compound dry-hot extremes across global biodiversity hotspots",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Tao",
+          "last_name": "Bao"
+        },
+        {
+          "first_name": "Xiyan",
+          "last_name": "Xu"
+        },
+        {
+          "first_name": "Gensuo",
+          "last_name": "Jia"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Biodiversity hotspots concentrate much of the world’s endemic diversity and are increasingly exposed to compound climatic stress, which could disturb the ecosystem functions that maintain biodiversity. Yet whether intensifying compound dry-hot extremes (CDHEs) are weakening ecosystem physiological activity, moisture regulation, and post-event recovery across biodiversity hotspots remains poorly understood. Here we combined a global daily CDHE database with satellite-constrained carbon and water flux observations to quantify ecosystem responses across 36 biodiversity hotspots during 2001-2021. The extent and frequency of CDHEs intensified across most biodiversity hotspots, with affected area increasing by 6% per decade and mean annual CDHE days rising by 0.48 days per decade. In the most exposed regions, ecosystems shifted from net carbon sinks under non-CDHE conditions to net carbon sources during CDHEs, accompanied by reduced evapotranspiration (ET). Ecosystem responses exhibited strong land-use/land-cover (LULC) dependence. Agriculture- and shrubland-dominated hotspots showed the strongest weakening of carbon sink and required the longest recovery times, whereas forest- and wetland-dominated hotspots maintained relatively high ET despite weakened carbon sinks. Recovery of carbon and water fluxes was particularly delayed in agriculture- and shrubland-dominated hotspots, suggesting persistent legacy effects on ecosystem functioning. These findings demonstrate that intensifying compound climate extremes are progressively increasing ecosystem functional stress and weakening ecosystem resilience within biodiversity hotspots under continued climate warming.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168192326005666",
+      "date_added": "2026-12-23",
+      "id": "97b05d2cdf01d48dffdedad938080154",
+      "topic": [
+        "statistics-big-data"
+      ]
+    },
+    {
+      "title": "Longer, more frequent, and more intense: fire-weather danger has systematically increased across the North Patagonian Andean forest in the last four decades",
+      "year": 2026,
+      "authors": [
+        {
+          "first_name": "Santiago I.",
+          "last_name": "Hurtado"
+        },
+        {
+          "first_name": "Rafael",
+          "last_name": "Maddio"
+        },
+        {
+          "first_name": "Victoria",
+          "last_name": "Matusevich"
+        },
+        {
+          "first_name": "Marcos H.",
+          "last_name": "Easdale"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Fire regimes are strongly governed by climate, and recent warming has intensified fire-conducive conditions globally. In northern Patagonia, a region characterized by strong climatic gradients, recent decades have exhibited marked hydroclimatic changes, including reduced precipitation and increasing temperatures. However, the extent to which these changes translate into shifts in fire-weather danger across spatial regimes, seasonal dynamics, and extreme conditions remains insufficiently quantified. Here, we assess changes in fire-weather danger in the North Patagonian Andean forest using fire-weather indices and their temporal evolution between past and present climate conditions, considering the period 1986-2025. We apply a clustering approach based on the 90th percentile annual cycle of fire-weather conditions to identify coherent fire-danger regimes, and quantify changes in fire-season length, frequency of moderate and high fire-danger days, and intensity of extreme fire-weather events. Our results reveal a coherent intensification of fire-weather danger consistent with regime intensification rather than structural reorganization. While the spatial structure of fire-danger regimes remains broadly stable, cluster boundaries shift systematically toward higher fire-danger categories, particularly along the Andean-Patagonian forest and forest-steppe transition zone. Extreme fire-weather indices - FWI, BUI, and ISI - show widespread increases concentrated in late summer and early autumn. This intensification cannot be attributed predominantly to BUI or ISI over most of the region. Extreme BUI values nonetheless rose significantly over the Andes of Río Negro and northern Chubut, indicating deepening fuel moisture deficits and enhanced potential for severe, stand-replacing fire behavior. These convergent changes indicate a systematic amplification of fire-weather danger operating simultaneously across spatial, seasonal, and extreme dimensions, with critical implications for the conservation of low-resilience Nothofagus forests and for regional fire management strategies.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168192326005320",
+      "date_added": "2026-12-23",
+      "id": "11435231ffb27f641a5b6afb806f8236",
+      "topic": [
+        "wildfire"
+      ]
     }
   ]
 }
