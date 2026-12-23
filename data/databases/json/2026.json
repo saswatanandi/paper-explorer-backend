@@ -2687,6 +2687,202 @@
       "topic": [
         "ecohydrology"
       ]
+    },
+    {
+      "title": "Co-occurring changes in forest disturbance and carbon-related functional indicators across China from 1986 to 2020",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Xiang",
+          "last_name": "Jia"
+        },
+        {
+          "first_name": "Guoqi",
+          "last_name": "Chai"
+        },
+        {
+          "first_name": "Jingxu",
+          "last_name": "Wang"
+        },
+        {
+          "first_name": "Yueting",
+          "last_name": "Wang"
+        },
+        {
+          "first_name": "Xin",
+          "last_name": "Tian"
+        },
+        {
+          "first_name": "Lingting",
+          "last_name": "Lei"
+        },
+        {
+          "first_name": "Long",
+          "last_name": "Chen"
+        },
+        {
+          "first_name": "Caixia",
+          "last_name": "Li"
+        },
+        {
+          "first_name": "Sanjun",
+          "last_name": "Yin"
+        },
+        {
+          "first_name": "Xiaoli",
+          "last_name": "Zhang"
+        },
+        {
+          "first_name": "Jun",
+          "last_name": "Du"
+        },
+        {
+          "first_name": "Langning",
+          "last_name": "Huo"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Forest disturbances are increasingly recognized as a threat to forest ecosystem stability under climate change and anthropogenic pressures. Using Landsat time-series imagery and the Continuous Change Detection and Classification (CCDC) algorithm on the Google Earth Engine (GEE) platform, we developed a 30-m forest disturbance dataset for China spanning 1986-2020 and examined its spatial associations with environmental and human-related factors. The results show that: (1) The unique disturbed forest footprint within the union forest mask reached 681,645 km2. Annual disturbed-event area increased significantly at the national scale, with a linear trend slope of 646.81 km2·yr−1. Significant increases were also observed in the southwestern and southeastern forest regions, with slopes of 172.48 km2·yr−1 and 494.67 km2·yr−1, respectively, whereas the northern and northeastern regions showed nonsignificant declines. (2) Forest disturbance density exhibited multidimensional and regionally heterogeneous spatial associations. Climate-related predictors accounted for 56.31% of normalized mean absolute TreeSHAP attribution in the national 0.5° random forest (RF) model, with the normalized difference vegetation index (NDVI), ID0, precipitation, temperature, and RX5day among the leading predictors. Excluding NDVI had negligible effects on predictive performance, whereas removing highly correlated climate predictors reduced performance and altered attribution patterns. Regional model transferability also weakened at 1° resolution, particularly in the northeastern and southwestern regions. (3) Between 2000-2010 and 2011-2020, disturbance density decreased in the northern and northeastern regions but increased in the southwestern and southeastern regions, whereas tree cover (TC) and net primary productivity (NPP) generally exhibited higher pixel-level distributions across all four regions. These co-occurring changes do not establish event-level post-disturbance recovery or carbon compensation. Our findings provide a spatially explicit basis for understanding forest disturbance dynamics and their environmental associations, supporting region-specific forest monitoring and management.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168192326006362",
+      "date_added": "2026-12-23",
+      "id": "132908b261f87df160ea6595f2512ff4",
+      "topic": [
+        "ecohydrology"
+      ]
+    },
+    {
+      "title": "GRACE-based hydrological drought intensification triggered a shift in agroecosystem resilience in Northeast China",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Jiaxin",
+          "last_name": "Lu"
+        },
+        {
+          "first_name": "Y.Jun",
+          "last_name": "Xu"
+        },
+        {
+          "first_name": "Guangxin",
+          "last_name": "Zhang"
+        },
+        {
+          "first_name": "Jingxuan",
+          "last_name": "Sun"
+        },
+        {
+          "first_name": "Yexiang",
+          "last_name": "Yu"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Hydrological drought is increasingly recognized as a critical driver of declining resilience in rainfed agroecosystems, potentially shifting them toward more vulnerable states under a changing climate. However, the timing and threshold at which resilience responds to hydrological drought remain poorly understood. Here, we investigated rainfed maize-soybean agroecosystems in Northeast China to quantify productivity loss, resistance, and recovery, and to identify the crop-specific thresholds in their responses to hydrological drought. We used satellite data collected from the Gravity Recovery and Climate Experiment (GRACE) and its continuation, GRACE Follow-On (GRACE-FO), to determine water storage anomalies. The data gaps were filled using seasonal trend decomposition with Loess (STL), spatially downscaled to 1 km using geographically weighted random forest, and linked with 8-day PML-v2 gross primary productivity (GPP) anomalies to identify GPP-associated hydrological droughts and drought-associated standardized GPP anomaly events. Our study found that GPP-associated hydrological droughts were less frequent but more persistent than all hydrological droughts, with mean frequencies of 0.09 and 0.31 events yr⁻¹, and mean durations of 7.45 and 5.50 months, respectively, while their mean intensity was slightly lower (1.30 and 1.38). Across crop-dominated grids, maize exhibited greater productivity loss, lower resistance, and a higher recovery index than soybean, with mean values of 1.31 versus 1.20, 2.82 versus 3.02, and 0.59 versus 0.52, respectively. From 2002 to 2022, productivity loss increased and resistance declined, particularly in maize-dominated areas, whereas recovery increased. Nonlinear analyses further revealed crop-specific empirical thresholds in the relationships between hydrological drought intensity and resistance, with fitted resistance thresholds of 1.89 for maize and 1.77 for soybean. These findings provide an event-based framework linking terrestrial water storage deficits with multidimensional agroecosystem resilience and offer a basis for drought risk diagnosis, irrigation planning, mitigation, and climate adaptation in rainfed agricultural regions.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168192326006234",
+      "date_added": "2026-12-23",
+      "id": "d2ba311377f82b55fc92bdca72be8c24",
+      "topic": [
+        "grace"
+      ]
+    },
+    {
+      "title": "Future warming reshapes evapotranspiration partitioning in rainfed maize systems through atmospheric drying and canopy dynamics",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Jiazhong",
+          "last_name": "Zheng"
+        },
+        {
+          "first_name": "Weiguang",
+          "last_name": "Wang"
+        },
+        {
+          "first_name": "Weihan",
+          "last_name": "Wang"
+        },
+        {
+          "first_name": "Tong",
+          "last_name": "Cui"
+        },
+        {
+          "first_name": "Dongjing",
+          "last_name": "Huang"
+        },
+        {
+          "first_name": "Shuai",
+          "last_name": "Chen"
+        },
+        {
+          "first_name": "Liyan",
+          "last_name": "Yang"
+        },
+        {
+          "first_name": "Shuai",
+          "last_name": "Cheng"
+        },
+        {
+          "first_name": "Bernard",
+          "last_name": "Engel"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Accurately characterizing evapotranspiration (ET) partitioning is essential for predicting how climate change will affect land-surface carbon, energy, and water budgets and for improving agricultural water management. In cropping systems, total ET can include plant transpiration (Ep), soil evaporation (Es), and canopy interception evaporation; in the present study, however, we focus specifically on the partitioning between Es and Ep and define actual evapotranspiration (AET) as Es + Ep. Although previous studies suggest that the transpiration fraction of total ET (Ep/ET) is relatively constrained across cropping systems, future warming and elevated atmospheric CO₂ (eCO₂) may substantially alter both transpiration processes and the distribution of ET components. Here, we used APSIM driven by 11 CMIP6 GCMs under SSP2-4.5 and SSP5-8.5 to quantify projected changes in Es and Ep across the Southwestern Plain of the Great Lakes (SPG), United States, during three future periods. Results showed that future warming did not simply alter ET magnitude, but reshaped ET partitioning mainly by increasing atmospheric demand and modifying canopy persistence. Actual evapotranspiration (AET) remained partitioned near evenly between Es (50-52%) and Ep (48-50%), but the dominant controls shifted spatially toward greater atmospheric demand, particularly under SSP5-8.5. Potential evapotranspiration (PET) and growing-season vapor pressure deficit (VPD) increased across all states, with the largest increases occurring in the far future period under SSP5-8.5. In contrast, leaf area duration (LAD) generally declined without eCO₂ but was partly sustained when eCO₂ was included, helping maintain transpiration dominance in some states. Despite this buffering effect, projected maize yield changes remained predominantly negative, and most counties exhibited yield declines associated with increasing VPD. Overall, eCO₂ partially moderated warming-induced changes in canopy development and ET partitioning, but did not offset intensified evaporative demand and atmospheric drying under stronger warming, highlighting increasing pressure on green-water use and rainfed maize production in the SPG.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168192326006313",
+      "date_added": "2026-12-23",
+      "id": "578314cb47d553e52f1cd597a5b3292c",
+      "topic": [
+        "ecohydrology"
+      ]
+    },
+    {
+      "title": "Antecedent Soil Moisture and Surface Energy Partitioning during Compound Drought and Heatwave Events over the Yangtze River Basin",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Yue",
+          "last_name": "Zhuo"
+        },
+        {
+          "first_name": "Zhiyong",
+          "last_name": "Wu"
+        },
+        {
+          "first_name": "Hai",
+          "last_name": "He"
+        },
+        {
+          "first_name": "Salvatore",
+          "last_name": "Pascale"
+        },
+        {
+          "first_name": "Zhenchen",
+          "last_name": "Liu"
+        },
+        {
+          "first_name": "Yuqing",
+          "last_name": "Feng"
+        },
+        {
+          "first_name": "Yangqian",
+          "last_name": "Li"
+        },
+        {
+          "first_name": "Shuhao",
+          "last_name": "Mei"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Compound drought and heatwave events (CDHEs) threaten agricultural and forest ecosystems, yet whether the role of antecedent soil moisture (SM) differs by event onset sequence remains unclear. Using the China Meteorological Forcing Dataset (CMFD) and ERA5-Land data for 1951-2024, we classified CDHEs in the Yangtze River Basin as drought-led or heatwave-led according to which constituent event began first. We then examined how the two CDHE types differed in antecedent land surface conditions and subsequent actual evapotranspiration (ET) responses to SM deficits. Additional analyses using the Global Land Evaporation Amsterdam Model (GLEAM) over its available period (1980-2024) assessed the robustness of the results across SM products. Drought-led events exhibited significant positive pre-compound Bowen ratio anomalies across products, consistent with a shift in surface energy partitioning toward sensible heating. In the main analysis, greater antecedent SM deficits were associated with greater compound-stage ET loss in drought-led events, with standardized coefficients of 0.259-0.322, whereas corresponding associations for heatwave-led events were not consistently supported across products. For grid cells with identifiable breakpoints, median ET-SM breakpoint percentiles were 5.66 and 10.39 for drought-led and heatwave-led events, respectively, although breakpoint positions varied with SM depth and data product. The relative prevalence of drought-led events showed a consistent positive association with climatological warm-season vapor pressure deficit across analytical settings (Spearman’s ρ = 0.25-0.37). These findings show that CDHEs with different onset sequences exhibit distinct antecedent land-surface states and ET responses, underscoring the importance of antecedent SM and atmospheric dryness in CDHE monitoring.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168192326006301",
+      "date_added": "2026-12-23",
+      "id": "a5b7542b3e1cca5a7441ea0e93778a5e",
+      "topic": [
+        "ecohydrology"
+      ]
     }
   ]
 }
