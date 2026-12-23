@@ -2640,6 +2640,53 @@
       "topic": [
         "meteorology"
       ]
+    },
+    {
+      "title": "Reduced forest resistance across five compound drought-heatwave events in the Yangtze River Basin",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Yating",
+          "last_name": "Gu"
+        },
+        {
+          "first_name": "Yuanwei",
+          "last_name": "Qin"
+        },
+        {
+          "first_name": "Xiaorong",
+          "last_name": "Wang"
+        },
+        {
+          "first_name": "Li",
+          "last_name": "Pan"
+        },
+        {
+          "first_name": "Kai",
+          "last_name": "Cheng"
+        },
+        {
+          "first_name": "Qinghua",
+          "last_name": "Guo"
+        },
+        {
+          "first_name": "Xiangming",
+          "last_name": "Xiao"
+        },
+        {
+          "first_name": "Guishan",
+          "last_name": "Yang"
+        }
+      ],
+      "journal": "Agricultural and Forest Meteorology",
+      "citations": 0,
+      "abstract": "Compound Drought-Heatwave events (CDHEs) have intensified substantially over recent decades, posing severe threats to forest ecosystem structure and functioning across the Yangtze River Basin in Central and Eastern China. This study investigated the resistance and resilience (recovery time) of forests in response to the five representative CDHE events (2006, 2011, 2013, 2019, and 2022) by integrating multiple vegetation indicators, including leaf area index (LAI), normalized difference vegetation index (NDVI), enhanced vegetation index (EVI), and gross primary productivity (GPP). We found that CDHE severity exhibited a noticeable west-to-east gradient, with increasing severity toward the middle and lower reaches of the basin, where the highest severity was consistently observed. CDHEs reduced forest LAI, NDVI, EVI, and GPP by more than 50% in most years. Forest resistance and recovery exhibited marked spatiotemporal heterogeneity under different levels of CDHE exposure. Forest resistance declined progressively across five events, with planted forests showing consistently lower resistance, while natural forests experienced a larger cumulative reduction over the study period (87.42% vs. 73.02%). Forest recovery time generally increased over time, indicating a slowing post-disturbance recovery capacity. XGBoost and Random Forest machine learning models further revealed that CDHE impacts are primarily controlled by environmental stressors (51.00% and 52.83% contribution to resistance models and 55.99% and 60.63% to recovery models), particularly drought and heat intensity. These findings highlight that forest stability under compound climate extremes is jointly governed by climatic stress intensity, ecosystem structure, and site conditions, underscoring the need for adaptive forest management strategies that enhance resilience under increasingly frequent CDHEs.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S016819232600643X",
+      "date_added": "2026-12-23",
+      "id": "eaf282c36c78caea3940860c711dcf31",
+      "topic": [
+        "ecohydrology"
+      ]
     }
   ]
 }
