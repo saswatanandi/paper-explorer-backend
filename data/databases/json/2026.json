@@ -2582,6 +2582,64 @@
       "topic": [
         "ecohydrology"
       ]
+    },
+    {
+      "title": "Couple a watershed hydrological model with an evapotranspiration module based on solar-induced chlorophyll fluorescence",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Boyu",
+          "last_name": "Zhang"
+        },
+        {
+          "first_name": "Xiaoqiang",
+          "last_name": "Wei"
+        },
+        {
+          "first_name": "Xiang",
+          "last_name": "Zeng"
+        },
+        {
+          "first_name": "Quan",
+          "last_name": "Zhang"
+        }
+      ],
+      "journal": "Journal of Hydrology",
+      "citations": 0,
+      "abstract": "Characterizing evapotranspiration (ET) processes is essential for understanding the physical driving forces of hydrological cycle as well as improving the sustainable water resource management. However, classical hydrological models such as the Soil and Water Assessment Tool (SWAT) typically define ET using meteorologically-based equations with some empirical parameters and assumption to simplify physical processes, leading to pronounced information loss and uncertainties associated with modelling simulations. In this study, we couple a SIF (solar-induced chlorophyll fluorescence)-based ET (ET-SIF) module with SWAT model to provide some validated information and thus enhance the descriptions of the hydrological processes. The coupled model is evaluated in the Hanjiang River Basin in China by comparing its performance with the original SWAT model. Results showed that the coupled SWAT model generally provides comparable performance with the original SWAT model. The coupled model showed that transpiration accounts for 66% of total ET over the entire season, while the original SWAT model produced a value of 30%. Further analysis showed that the lower transpiration contribution to total ET of the original SWAT model results from the simplified plant growth module with severely underestimated leaf area index (LAI), which is the main difference from the coupled SWAT model with the remotely-sensed products of vegetation physiological activities. The results of this study indicate that SIF can be used to represent ET within hydrological models, enabling more realistic characterization of hydrological processes.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022169426020731",
+      "date_added": "2026-12-23",
+      "id": "909176125cfdfa7c88b23fba2b83c424",
+      "topic": [
+        "ecohydrology"
+      ]
+    },
+    {
+      "title": "The spatial connectivity of UK daily rainfall contracted over six decades: A complex network analysis",
+      "year": 2027,
+      "authors": [
+        {
+          "first_name": "Shubham",
+          "last_name": "Tiwari"
+        },
+        {
+          "first_name": "Laura",
+          "last_name": "Turnbull"
+        },
+        {
+          "first_name": "John",
+          "last_name": "Wainwright"
+        }
+      ],
+      "journal": "Journal of Hydrology",
+      "citations": 0,
+      "abstract": "Rainfall change is usually described through trends at individual locations, but hydrological risk also depends on whether distant places experience wet and dry conditions together. Changes in this spatial dependence across the United Kingdom have received less attention. We analyzed daily HadUK-Grid rainfall from 1961 to 2020 across 713 gauge-anchored 12 km grid cells. Weighted Spearman correlation networks were constructed for two 30-year periods and for each year, with separate analyses of distance, seasonality, extreme-event coincidence and sensitivity to changes in the gauge network. Mean pairwise correlation fell by 2.6% between 1961-1990 and 1991-2020, while network density at a moderate correlation threshold declined by 5.3% and global efficiency by 2.8%. All three annual metrics identified a change point around 1997. Mean edge weight remained stable, indicating that connections were lost rather than uniformly weakened. The reduction increased with distance: correlation changed little below 50 km, whereas the number of links extending more than 300 km declined by 15.7%. The change was concentrated in summer, when network density fell by 8.3%; winter connectivity remained stable despite larger increases in rainfall and extreme-event frequency. Extreme rainfall became 13.3 to 16.6% more frequent, but the event-coincidence metrics did not increase beyond what would be expected from the higher event frequency. The decline persisted across moderate thresholds, gauge-completeness domains and a fully weighted network. UK daily rainfall has therefore become less connected over long distances, particularly in summer, while short-range relationships have remained largely stable. The contrast with trends in rainfall amount and extreme-event frequency indicates that spatial dependence cannot be inferred from rainfall trends alone and should not be treated as a fixed property in flood-risk assessment and water-resource planning.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022169426020974",
+      "date_added": "2026-12-23",
+      "id": "b7762e60616ff87712418d225d1f7b5e",
+      "topic": [
+        "meteorology"
+      ]
     }
   ]
 }
