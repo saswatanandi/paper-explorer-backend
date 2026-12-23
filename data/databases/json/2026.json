@@ -2485,6 +2485,103 @@
       "topic": [
         "statistics-big-data"
       ]
+    },
+    {
+      "title": "Differential El Niño Predictability in Analog-Based Water Supply Forecasts",
+      "year": 2026,
+      "authors": [
+        {
+          "first_name": "C.",
+          "last_name": "Alesse"
+        },
+        {
+          "first_name": "T.",
+          "last_name": "Piechota"
+        },
+        {
+          "first_name": "G.",
+          "last_name": "Tootle"
+        },
+        {
+          "first_name": "V.",
+          "last_name": "Lakshmi"
+        }
+      ],
+      "journal": "Geophysical Research Letters",
+      "citations": 0,
+      "abstract": "Strong El Niño conditions forecast for winter 2026-27 (ONI ≥ +2.0°C) motivate renewed examination of ENSO teleconnection reliability. While widely used for seasonal hydrologic prediction, forecast skill remains poorly quantified across variables and regions. This study presents cross-validated analog forecasts for 330 snowpack and 541 streamflow stations using six historical El Niño analogs (1982-83 through 2023-24). Results reveal differential predictability between hydrologic variables. Streamflow shows spatially coherent signals-Southeast wet (209 stations >50% above-normal probability), Pacific Northwest/Ohio Valley dry (110 stations >50% below-normal). In contrast, snowpack exhibits fragmentation with 50% of stations near-normal. Cross-validation confirms strongest skill in core teleconnection regions (Southeast streamflow: 48% hit rate). However, the 2015-16 analog demonstrates that other atmospheric forcings can override ENSO-despite +2.5°C ONI, western stations showed near-normal conditions, showing the limitations on ENSO-based predictability.",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL126375",
+      "date_added": "2026-12-23",
+      "id": "0c5b61cefb6d636db43c84ce891ab226",
+      "topic": [
+        "teleconnection"
+      ]
+    },
+    {
+      "title": "Dominant Pathways of Anomalous Terrestrial Water Storage Loss",
+      "year": 2026,
+      "authors": [
+        {
+          "first_name": "P.",
+          "last_name": "Greve"
+        },
+        {
+          "first_name": "A.",
+          "last_name": "Dengri"
+        },
+        {
+          "first_name": "S. P.",
+          "last_name": "Heselschwerdt"
+        }
+      ],
+      "journal": "Geophysical Research Letters",
+      "citations": 0,
+      "abstract": "Gravitation satellite-era observations show widespread and accelerating declines in terrestrial water storage (TWS). However, the dominant pathways underlying these losses remain poorly constrained. While most previous studies focus on precipitation partitioning, we focus on the partitioning of TWS losses into lateral and vertical components. We analyse 724 large river basins over the period 2004-2024 and attribute monthly anomalous TWS losses to three distinct pathways: precipitation deficit, excess evapotranspiration, and excess discharge using observation-based data sets. At the global scale, precipitation deficit is the dominant pathway, robust across six combinations of precipitation and evaporation data sets. Under precipitation-neutral conditions, evapotranspiration excess dominates in arid basins, whereas discharge excess dominates in humid basins. Extending the accumulation time window shifts the attribution toward discharge, highlighting the importance of drainage memory. Our results show that pathways of TWS losses are organized along Budyko principles, with implications for water monitoring and management in arid versus humid regions.",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL125900",
+      "date_added": "2026-12-23",
+      "id": "553ee9d331f1ab8fe5f469c09fba2fd1",
+      "topic": [
+        "statistics-big-data"
+      ]
+    },
+    {
+      "title": "Do years with extreme precipitation anomalies magnify legacy effects in semi-arid grassland ecosystems?",
+      "year": 2026,
+      "authors": [
+        {
+          "first_name": "Kathleen V.",
+          "last_name": "Condon"
+        },
+        {
+          "first_name": "E. Greg",
+          "last_name": "Tooley"
+        },
+        {
+          "first_name": "J. Alexander",
+          "last_name": "Siggers"
+        },
+        {
+          "first_name": "Matthew A.",
+          "last_name": "Sturchio"
+        },
+        {
+          "first_name": "Olivia L.",
+          "last_name": "Hajek"
+        },
+        {
+          "first_name": "Alan K.",
+          "last_name": "Knapp"
+        }
+      ],
+      "journal": "Journal of Ecology",
+      "citations": 0,
+      "abstract": "Anthropogenic global change has amplified the hydrological cycle, increasing the frequency and magnitude of extreme precipitation years. Grasslands are particularly sensitive to precipitation variability, and it is well-documented that the legacy effects of previous year precipitation or production can modify ecosystem functioning in subsequent years. While previous studies have focused on legacy effects following severe or multi-year extremes, the interactions of past and current extremes are understudied but increasingly important with rising hydroclimate volatility. We assessed legacies of extreme dry and wet years by adding water in consecutive naturally occurring extreme years in northern Colorado's semi-arid shortgrass steppe. Our goal was to assess legacy impacts-alterations in resources and ecosystem structure and function that may carry over from previous years-after extreme precipitation years. Specifically, we (1) paired a naturally occurring extreme drought in 2022 with a water addition treatment that simulated average growing season precipitation and (2) assessed ecosystem responses in these plots in the following year under average or extreme wet precipitation treatments. In addition, we opportunistically quantified the legacy effects of these antecedent extremes during a second natural extreme drought in 2024. We found evidence for both positive and negative legacy effects on key resources and ecosystem functioning. In 2023, soil moisture was reduced early in the season following the natural 2022 extreme drought, but this legacy only emerged in the late season for the 2023 extreme wet treatment. Soil N remained increased throughout the season after extreme drought but this effect disappeared with extremely high precipitation. Regardless of current precipitation, canopy greenness responded positively to a past extreme drought early in the season, with current conditions dominating later. A positive legacy effect of extreme drought on mid-season ANPP was also evident, but not under extreme wet conditions. Conversely, prior extreme drought reduced soil CO 2 flux only under current precipitation extremes. Finally, the extreme drought in 2024 eliminated most legacy effects. Synthesis . We found little evidence that consecutive extreme precipitation years magnified legacy effects. Instead, extreme years more often muted precipitation legacies due to the strong control that the current year's precipitation exerts on ecosystem functioning.",
+      "url": "https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.70519",
+      "date_added": "2026-12-23",
+      "id": "be034d27a4e90d37aefced53a98a4dce",
+      "topic": [
+        "ecohydrology"
+      ]
     }
   ]
 }
